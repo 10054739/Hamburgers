@@ -1,0 +1,16 @@
+body {
+    font-family: system-ui, sans-serif;
+    padding: 24px;
+    background-color: hsl(171, 59%, 69%);
+}
+
+#greeting {
+    color: #85468d;
+}
+
+button {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    cursor: pointer;
+}
